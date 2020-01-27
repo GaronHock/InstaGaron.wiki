@@ -17,7 +17,7 @@ DATABASE SCHEMA
 * index on `username` unique: true
 * index on `email` unique: true
 * index on `session_token` unique: true
-## `phtotos`
+## `photos`
 | Column name | Data-type | Details |
 | ----------- | --------- | ------- |
 | `id` | integer | unique, indexed,not null primary key |
