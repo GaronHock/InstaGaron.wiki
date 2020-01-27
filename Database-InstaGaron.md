@@ -2,7 +2,7 @@ Welcome to the InstaGaron wiki!
 
 DATABASE SCHEMA 
 # Database Schema
-#`Users`
+# `Users`
 | Column name | Data-type | Details |
 | ----------- | --------- | ------- |
 | `id`        |    integer    |   not null, primary key|
