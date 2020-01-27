@@ -1,9 +1,10 @@
+```JAVASCRIPT
 {
   entities: {
     	Users: {
       		1: {
-        			id: 1,
-        			Username: GaronHock
+        		id: 1,
+        	        Username: GaronHock
 			email: garonhock@yahoo.com
 			photo_url:  “123453vdfvdfs”
 			profile_picture: “23432424t4325q”
@@ -95,3 +96,4 @@
   },
   session: { currentUserId: 25 }
 }
+```
