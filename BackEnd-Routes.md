@@ -1,20 +1,27 @@
 `Backend Routes`
 `HTML`
-   GET / StaticPagesController#root
-API Endpoints
+   • GET / StaticPagesController#root
+`API Endpoints`
 `users`
-GET /api/users - returns the user information of displayed chirps and for the User Search feature
-POST /api/users - sign up
+   •GET /api/users -  the User Search feature
+   •GET /api/users/new  - sign up form for new user
+   •SHOW /api/users/:userid - show specific user page
+   •POST /api/users - create new user
+   •PATCH  /api/users/:id - edit existing user
+   •DELETE /api/users/:userId  - delete user
+
 `session`
-POST /api/session - log in
-DELETE /api/session - log out
-`chirps`
-GET /api/chirps - returns relevant chirps (filtered by data/params)
-GET /api/chirps/:id - returns chirp
-POST /api/chirps - creates a chirp
-PATCH /api/chirps/:id - edit a chirp
-DELETE /api/chirps/:id - remove a chirp
+  •POST /api/session - log in
+  •DELETE /api/session - log out
+`Photos`
+GET /api/photos/:user_id - returns specific photo for user
+POST /api/photos - creates a photo
+PATCH /api/photos/:user_id - edit a photo, comments/description
+DELETE /api/photos/:id - remove a photo
 `likes`
-POST /api/chirps/:chirp_id/likes - like a chirp
-DELETE /api/chirps/:chirp_id/likes - unlike a chirp
-Note: likes does not include a GET route because we will have these routes render the api/chirps/show.json.jbuilder view. See Sample State.
+POST /api/photo/:photo_id/likes - like a photo
+DELETE /api/photo/:photo_id/likes - unlike a photo
+
+
+`Followers`
+ •Get /api/followers/:user_id ---get followers for a specific user---index
