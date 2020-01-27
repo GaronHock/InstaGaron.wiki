@@ -32,6 +32,7 @@
 
 
   `•DELETE /api/session - log out`
+
 `Photos`
 
 
