@@ -8,11 +8,9 @@
 `API Endpoints`
 
 `users`
+
+     GET /api/users/:userId/feed-  Populate users main feed
    `•GET /api/users -  the User Search feature`
-
-
-   `•GET /api/users/new  - sign up form for new user`
-
 
    `•SHOW /api/users/:userid - show specific user page`
 
@@ -35,8 +33,7 @@
 
 `Photos`
 
-
-`GET /api/photos/:user_id - returns specific photo for user`
+`GET /api/photos/:id - returns specific photo for user`
 
 
 `POST /api/photos - creates a photo`
@@ -61,5 +58,3 @@
 
 `Followers`
 
-
- •Get /api/followers/:user_id ---get followers for a specific user---index
