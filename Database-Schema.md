@@ -11,7 +11,6 @@ DATABASE SCHEMA
 | `password_digest` | string | not null |
   | biography | text|n/a |
 | `session_token` | string |  null |
-| `profile_pic_url` | string | N/A |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * index on `username` unique: true
@@ -23,7 +22,6 @@ DATABASE SCHEMA
 | `id` | integer | unique, indexed,not null primary key |
 | `user_id` | integer | unique, indexed, foreign_key |
 | `description` | text | n/a |
-| `photo_url` | string |  n/a|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * index on `id` unique: true
@@ -32,12 +30,11 @@ DATABASE SCHEMA
 ## `comments`
 | Column name | Data-type | Details |
 | ----------- | --------- | ------- |
-| `name` | string | not null, unique |
 | `id` | integer | not null, unique, indexed, primary key |
 | `created_at` | datetime |  not null |
 | updated_at | datetime | not null |
 | `user_id`  |  integer | not null, foreign_key|
-|  `comment_body`| text | n/a |
+|  `body`| text | n/a |
 | photo_id   |  integer | not_null, foreign_key|
 * index on `user_id` unique: true, null:false
 * user_id references user
@@ -46,6 +43,7 @@ DATABASE SCHEMA
 | ----------- | --------- | ------- |
 | `id` | integer | not null, unique, indexed |
 | `user_id` | integer | not null, unique, indexed,foreign_key |
+| `photo_id`| integer | not null|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * index on `user_id` unique: true, null: false
@@ -55,7 +53,8 @@ DATABASE SCHEMA
 | Column name | Data-type | Details |
 | ----------- | --------- | ------- |
 | `id` | integer | not null, primary key|
-| `user_id` | integer | not null, foreign_key|
+| `follower_id` | integer | not null, foreign_key|
+| `follower_user_id` | integer | not null, foreign_key|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * index on `user_id` unique: true, null: false
